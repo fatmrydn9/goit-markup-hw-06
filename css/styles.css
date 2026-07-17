@@ -39,10 +39,26 @@ body {
   background-color: #ffffff;
 }
 .container {
-  width: 1158px;
+  max-width: 320px;
   margin: 0 auto;
-  padding: 0 15px;
+  padding-left: 16px;
+  padding-right: 16px;
 }
+
+@media screen and (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .container {
+    max-width: 1158px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+
 .section {
   padding-top: 120px;
   padding-bottom: 120px;
@@ -181,6 +197,38 @@ img {
 .hero-button:focus {
   background-color: #404bbf;
 }
+.navigation,
+.address {
+  display: none;
+}
+
+.menu-open-btn {
+  margin-left: auto;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.menu-open-icon {
+  display: block;
+  fill: #2f2f37;
+}
+
+@media screen and (min-width: 768px) {
+  .navigation {
+    display: flex;
+  }
+
+  .address {
+    display: block;
+  }
+
+  .menu-open-btn {
+    display: none;
+  }
+}
+
 .feature-title {
   font-family: "Roboto", sans-serif;
   font-weight: 500;
