@@ -53,7 +53,7 @@
       <section class="feature section">
         <div class="container">
           <ul class="feature-list">
-            <li>
+            <li class="feature-item">
               <div class="feature-icon-container">
                 <svg class="feature-icon" width="64" height="64">
                   <use href="./images/symbol-defs.svg#icon-antenna"></use>
@@ -65,7 +65,7 @@
                 the perfect and creative solution.
               </p>
             </li>
-            <li>
+            <li class="feature-item">
               <div class="feature-icon-container">
                 <svg class="feature-icon" width="64" height="64">
                   <use href="./images/symbol-defs.svg#icon-clock"></use>
@@ -77,7 +77,7 @@
                 within the shortest possible time.
               </p>
             </li>
-            <li>
+            <li class="feature-item">
               <div class="feature-icon-container">
                 <svg class="feature-icon" width="64" height="64">
                   <use href="./images/symbol-defs.svg#icon-diagram"></use>
@@ -89,7 +89,7 @@
                 opportunities and minimize risk.
               </p>
             </li>
-            <li>
+            <li class="feature-item">
               <div class="feature-icon-container">
                 <svg class="feature-icon" width="64" height="64">
                   <use href="./images/symbol-defs.svg#icon-astronaut"></use>
@@ -111,6 +111,7 @@
             <li class="team-card">
               <img
                 src="./images/mark.png"
+                srcset="./images/mark.png 1x, ./images/mark@2x.png 2x"
                 alt="Mark Guerrero"
                 width="264"
                 height="260"
@@ -176,6 +177,7 @@
             <li class="team-card">
               <img
                 src="./images/tom.png"
+                srcset="./images/tom.png 1x, ./images/tom@2x.png 2x"
                 alt="Tom Ford"
                 width="264"
                 height="260"
@@ -241,6 +243,7 @@
             <li class="team-card">
               <img
                 src="./images/camila.png"
+                srcset="./images/camila.png 1x, ./images/camila@2x.png 2x"
                 alt="Camila Garcia"
                 width="264"
                 height="260"
@@ -306,6 +309,7 @@
             <li class="team-card">
               <img
                 src="./images/daniel.png"
+                srcset="./images/daniel.png 1x, ./images/daniel@2x.png 2x"
                 alt="Daniel Wilson"
                 width="264"
                 height="260"
@@ -379,6 +383,10 @@
               <div class="portfolio-image">
                 <img
                   src="./images/Banking_App.jpg"
+                  srcset="
+                    ./images/Banking_App.jpg    1x,
+                    ./images/Banking_App@2x.jpg 2x
+                  "
                   alt="Banking App"
                   width="360"
                   height="300"
@@ -398,6 +406,10 @@
               <div class="portfolio-image">
                 <img
                   src="./images/Cashless_Payment.png"
+                  srcset="
+                    ./images/Cashless_Payment.png    1x,
+                    ./images/Cashless_Payment@2x.png 2x
+                  "
                   alt="Cashless Payment"
                   width="360"
                   height="300"
@@ -417,6 +429,10 @@
               <div class="portfolio-image">
                 <img
                   src="./images/Meditation_App.png"
+                  srcset="
+                    ./images/Meditation_App.png    1x,
+                    ./images/Meditation_App@2x.png 2x
+                  "
                   alt="Meditation App"
                   width="360"
                   height="300"
@@ -436,6 +452,10 @@
               <div class="portfolio-image">
                 <img
                   src="./images/Taxi_Service.jpg"
+                  srcset="
+                    ./images/Taxi_Service.jpg    1x,
+                    ./images/Taxi_Service@2x.jpg 2x
+                  "
                   alt="Taxi Service"
                   width="360"
                   height="300"
@@ -455,6 +475,10 @@
               <div class="portfolio-image">
                 <img
                   src="./images/Screen_Illustrations.jpg"
+                  srcset="
+                    ./images/Screen_Illustrations.jpg    1x,
+                    ./images/Screen_Illustrations@2x.jpg 2x
+                  "
                   alt="Screen Illustrations"
                   width="360"
                   height="300"
@@ -474,6 +498,10 @@
               <div class="portfolio-image">
                 <img
                   src="./images/Online_Courses.jpg"
+                  srcset="
+                    ./images/Online_Courses.jpg    1x,
+                    ./images/Online_Courses@2x.jpg 2x
+                  "
                   alt="Online Courses"
                   width="360"
                   height="300"
@@ -659,5 +687,78 @@
         <button class="modal-submit-button" type="submit">Send</button>
       </div>
     </div>
+    <div class="mobile-menu">
+      <button
+        class="mobile-menu-close"
+        type="button"
+        aria-label="Close mobile menu"
+      >
+        <svg class="mobile-menu-close-icon" width="8" height="8">
+          <use href="./images/symbol-defs.svg#icon-close"></use>
+        </svg>
+      </button>
+      <nav class="mobile-menu-nav">
+        <ul class="mobile-menu-list">
+          <li>
+            <a class="mobile-menu-link current" href="./index.html">Studio</a>
+          </li>
+          <li>
+            <a class="mobile-menu-link" href="#portfolio">Portfolio</a>
+          </li>
+          <li>
+            <a class="mobile-menu-link" href="#contacts">Contacts</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="mobile-menu-bottom">
+        <address class="mobile-menu-address">
+          <ul class="mobile-menu-address-list">
+            <li>
+              <a class="mobile-menu-phone" href="tel:+110001111111">
+                +11 (000) 111-11-11
+              </a>
+            </li>
+            <li>
+              <a class="mobile-menu-email" href="mailto:info@devstudio.com">
+                info@devstudio.com
+              </a>
+            </li>
+          </ul>
+        </address>
+        <ul class="mobile-menu-social-list">
+          <li>
+            <a class="mobile-menu-social-link" href="#">
+              <svg width="24" height="24">
+                <use href="./images/symbol-defs.svg#icon-instagram"></use>
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a class="mobile-menu-social-link" href="#">
+              <svg width="24" height="24">
+                <use href="./images/symbol-defs.svg#icon-twitter"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-menu-social-link" href="#">
+              <svg width="24" height="24">
+                <use href="./images/symbol-defs.svg#icon-facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-menu-social-link" href="#">
+              <svg width="24" height="24">
+                <use href="./images/symbol-defs.svg#icon-linkedin"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <script src="./js/mobile-menu.js"></script>
   </body>
 </html>
