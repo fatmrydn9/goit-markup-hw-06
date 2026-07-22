@@ -242,10 +242,8 @@ img {
 
 @media screen and (min-width: 1158px) and (min-resolution: 192dpi) {
   .hero {
-    background-image: linear-gradient(
-        rgba(46, 47, 66, 0.7),
-        rgba(46, 47, 66, 0.7)
-      ),
+    background-image:
+      linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
       url(../images/hero-desktop@2x.jpg);
   }
 }
@@ -415,14 +413,12 @@ img {
 }
 
 .section-title {
-  margin-bottom: 8px;
-
+  margin-bottom: 72px;
   font-size: 36px;
   font-weight: 700;
   line-height: 1.11;
   letter-spacing: 0.02em;
   text-align: center;
-
   color: #2e2f42;
 }
 .team {
@@ -638,15 +634,16 @@ img {
 }
 
 .footer .container {
+  max-width: 584px;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  flex-wrap: wrap;
+  align-items: baseline;
 }
 
 .footer-logo-container {
-  margin-right: 0;
-  margin-bottom: 72px;
-  text-align: center;
+  margin-right: 24px;
+  margin-bottom: 0;
 }
 
 .footer-social-text {
@@ -707,7 +704,7 @@ img {
   }
 
   .footer-social-container {
-    margin-left: 24px;
+    margin-left: 0;
     margin-bottom: 72px;
     text-align: left;
   }
@@ -715,6 +712,7 @@ img {
   .footer-subscribe {
     width: auto;
     margin-top: 0;
+    margin-left: 0;
     text-align: left;
   }
 
@@ -730,10 +728,6 @@ img {
 }
 
 @media screen and (min-width: 1158px) {
-  .footer {
-    padding: 100px 0;
-  }
-
   .footer .container {
     max-width: 1158px;
     flex-wrap: nowrap;
@@ -741,15 +735,10 @@ img {
 
   .footer-logo-container {
     margin-right: 120px;
-    margin-bottom: 0;
-  }
-
-  .footer-social-container {
-    margin-left: 0;
-    margin-bottom: 0;
   }
 
   .footer-subscribe {
+    margin-top: 0;
     margin-left: 80px;
   }
 }
@@ -840,6 +829,8 @@ img {
   min-height: 584px;
 
   padding: 72px 16px 24px;
+  background-color: #fcfcfc;
+  border-radius: 4px;
 
   box-shadow:
     0px 1px 1px rgba(0, 0, 0, 0.14),
